@@ -12,7 +12,7 @@ test("Displays blurb", () => {
 
   expect(
     screen.getByText(
-      "Hi, I'm Sarah. I'm a software engineer living in Hayward, CA with my partner and 2 cats. When I'm not working, I love powerlifting, dance, rock climbing, and playing video games!"
+      "Hi, I'm Sarah. I'm a software engineer living in the San Francisco Bay Area. When I'm not working, I love powerlifting, dance, rock climbing, and playing video games!"
     )
   );
 });
@@ -29,6 +29,9 @@ test("Displays social links", () => {
   expect(screen.getByRole("link", { name: "Github" })).toBeInTheDocument();
   expect(screen.getByRole("link", { name: "LinkedIn" })).toBeInTheDocument();
   expect(screen.getByRole("link", { name: "Email" })).toBeInTheDocument();
+  expect(
+    screen.getByRole("link", { name: "OpenPowerlifting Profile" })
+  ).toBeInTheDocument();
   expect(
     screen.getByRole("link", { name: "Show me your cat!" })
   ).toBeInTheDocument();
