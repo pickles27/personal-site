@@ -1,4 +1,10 @@
-import { FaGithub, FaLinkedin, FaEnvelope, FaCat } from "react-icons/fa6";
+import {
+  FaGithub,
+  FaLinkedin,
+  FaEnvelope,
+  FaCat,
+  FaDumbbell,
+} from "react-icons/fa6";
 
 export const socialLinks = [
   {
@@ -15,6 +21,11 @@ export const socialLinks = [
     href: "mailto:sarah.pickrahn@gmail.com",
     logo: <FaEnvelope />,
     label: "Email",
+  },
+  {
+    href: "https://www.openpowerlifting.org/u/sarahpickrahn",
+    logo: <FaDumbbell />,
+    label: "OpenPowerlifting Profile",
   },
   {
     href: "https://onlycats.gg",
