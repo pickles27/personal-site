@@ -17,8 +17,8 @@ export default function Home() {
         <h1 className="font-serif text-xl">Sarah Pickrahn</h1>
         <p className="text-slate-800">
           Hi, I&apos;m Sarah. I&apos;m a software engineer living in the San
-          Francisco Bay Area. When I&apos;m not working, I love powerlifting,
-          dance, rock climbing, and playing video games!
+          Francisco Bay Area. When I&apos;m not working, I&apos;m playing
+          chess, thinking about chess, or powerlifting.
         </p>
         <SocialLinks />
       </div>

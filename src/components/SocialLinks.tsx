@@ -3,6 +3,7 @@ import {
   FaLinkedin,
   FaEnvelope,
   FaCat,
+  FaChessKnight,
   FaDumbbell,
 } from "react-icons/fa6";
 
@@ -21,6 +22,11 @@ export const socialLinks = [
     href: "mailto:sarah.pickrahn@gmail.com",
     logo: <FaEnvelope />,
     label: "Email",
+  },
+  {
+    href: "https://www.chess.com/member/powerpicklzzzzz",
+    logo: <FaChessKnight />,
+    label: "Chess.com Profile",
   },
   {
     href: "https://www.openpowerlifting.org/u/sarahpickrahn",
